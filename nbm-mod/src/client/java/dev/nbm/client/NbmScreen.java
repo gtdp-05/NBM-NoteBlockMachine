@@ -99,7 +99,7 @@ public class NbmScreen extends Screen {
         int rw = width - rx - PAD;
 
         modeBtn = ButtonWidget.builder(Text.literal(modeLabel()), b -> {
-            mode = (mode + 1) % 3;
+            mode = (mode + 1) % 2;
             b.setMessage(Text.literal(modeLabel()));
         }).dimensions(rx, 40, (rw - 8) / 2, 20).build();
         addDrawableChild(modeBtn);
@@ -149,11 +149,7 @@ public class NbmScreen extends Screen {
     }
 
     private String modeLabel() {
-        return switch (mode) {
-            case 0 -> "形状：U";
-            case 1 -> "形状：直线";
-            default -> "形状：立体";
-        };
+        return mode == 1 ? "形状：直线" : "形状：U";
     }
 
     private String drumLabel() {
@@ -226,11 +222,9 @@ public class NbmScreen extends Screen {
             String produced = null;
             try {
                 dev.nbm.NbsConverter.Options opt = new dev.nbm.NbsConverter.Options();
-                opt.mode = switch (modeIdx) {
-                    case 1 -> dev.nbm.Layout.Mode.LINEAR;
-                    case 2 -> dev.nbm.Layout.Mode.THREE_D;
-                    default -> dev.nbm.Layout.Mode.U;
-                };
+                opt.mode = (modeIdx == 1)
+                        ? dev.nbm.Layout.Mode.LINEAR
+                        : dev.nbm.Layout.Mode.U;
                 opt.rowLen = rl;
                 opt.drums = dr;
                 opt.maxVoices = dr ? 3 : 2;
