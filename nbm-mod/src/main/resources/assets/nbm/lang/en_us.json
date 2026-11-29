@@ -1,0 +1,11 @@
+{
+  "key.nbm.open": "Open Note Block Music Panel",
+  "key.nbm.rotate": "Preview: Rotate 90",
+  "key.nbm.up": "Preview: Origin North",
+  "key.nbm.down": "Preview: Origin South",
+  "key.nbm.left": "Preview: Origin West",
+  "key.nbm.right": "Preview: Origin East",
+  "key.nbm.close": "Preview: Close",
+  "key.nbm.solid": "Preview: Toggle Solid/Wire",
+  "category.nbm": "Note Block Music"
+}

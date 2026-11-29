@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nbm",
+  "version": "1.0.0",
+  "name": "NoteBlock Machine",
+  "description": "把 .nbs 谱子一键铺成 Minecraft 里真正能演奏的红石音乐机。内置 NBS 解析与布局引擎，纯 Java 实现，不依赖外部程序。",
+  "authors": ["YG"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.nbm.NoteBlockMusic"],
+    "client": ["dev.nbm.client.NoteBlockMusicClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}

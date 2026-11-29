@@ -1,0 +1,66 @@
+# ---- Gradle ----
+.gradle/
+build/
+build_pyi/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+
+# ---- Python 原型（转换逻辑已移植到 Java，这些是开发期验证用）----
+*.py
+__pycache__/
+*.pyc
+*.spec
+dist/
+*_out/
+*_run/
+
+# ---- 调试产物 ----
+build.log
+javap.txt
+*.log
+
+# ---- 测试资源（版权原因不发布）----
+midi/
+
+# ---- 构建/测试输出 ----
+output/
+发布包/
+红石音乐机-*.zip
+selftest_*/
+jartest/
+tmp_run/
+_backup/
+
+# ---- 已废弃的旧流程 ----
+转换NBS并部署.bat
+USAGE.md
+上传材料.md
+
+# ---- 本地工具链 ----
+.tooling/
+
+# ---- 系统 ----
+Thumbs.db
+.DS_Store
+# ---- 抓站临时文件 ----
+tmp_*.html
+tmp_*.js
+
+# ---- 视频与素材 ----
+video/
+*.mp4
+*.wav
+*.png
+*.jpg
+
+# ---- 视频抽帧与 bundle ----
+frames/
+*.bundle
+
+# 截图要发布
+!docs/*.png

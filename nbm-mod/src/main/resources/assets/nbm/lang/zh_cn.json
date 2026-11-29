@@ -1,0 +1,11 @@
+{
+  "key.nbm.open": "打开红石音乐机面板",
+  "key.nbm.rotate": "预览：旋转 90°",
+  "key.nbm.up": "预览：起点向北",
+  "key.nbm.down": "预览：起点向南",
+  "key.nbm.left": "预览：起点向西",
+  "key.nbm.right": "预览：起点向东",
+  "key.nbm.close": "预览：关闭",
+  "key.nbm.solid": "预览：切换实体/线框",
+  "category.nbm": "红石音乐机"
+}
