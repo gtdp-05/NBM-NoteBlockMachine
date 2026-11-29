@@ -12,6 +12,8 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Size](https://img.shields.io/badge/jar-102_KB-brightgreen)
 
+**[B 站演示视频](https://www.bilibili.com/video/BV1y41yzaE15/)**
+
 ![面板](docs/panel.png)
 
 ---
@@ -79,6 +81,15 @@
 ## 安装
 
 **前置**：Minecraft **1.21.1** + Fabric Loader 0.16+ + Fabric API
+
+### 下载
+
+| 渠道 | 地址 |
+|---|---|
+| **GitHub** | [nbm-1.0.0.jar](https://github.com/gtdp-05/NBM-NoteBlockMachine/releases/download/v1.0.0/nbm-1.0.0.jar) |
+| **国内（蓝奏云）** | [jellycat.lanzoum.com/b0md0pmxg](https://jellycat.lanzoum.com/b0md0pmxg)　密码 `0000` |
+
+### 安装
 
 ```
 .minecraft/mods/
